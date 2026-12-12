@@ -39,6 +39,7 @@
 ```bash
 python scripts/sync_skills.py --dry-run   # 只看会拉什么，不落盘
 python scripts/sync_skills.py             # 实际同步
+python scripts/selftest.py                # 离线自检（不联网）
 ```
 
 本地跑也会改写 `skills/` 和 `sync-state.json`，注意先 `git status` 看一眼。

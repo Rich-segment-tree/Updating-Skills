@@ -29,6 +29,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Self test
+        run: python scripts/selftest.py
+
       - name: Sync skills
         env:
           # 内置 token 即可读取公开仓库；要同步私有仓库需换成有 repo 权限的 secret
