@@ -32,14 +32,6 @@
       "path": "docx",
       "source": "https://github.com/appautomaton/document-SKILLs/tree/master/docx"
     },
-    "grill-me": {
-      "branch": "main",
-      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
-      "files": 2,
-      "name": "grill-me",
-      "path": "skills/productivity/grill-me",
-      "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me"
-    },
     "grilling": {
       "branch": "main",
       "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
