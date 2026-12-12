@@ -1,0 +1,8 @@
+https://github.com/appautomaton/document-SKILLs/tree/master/docx
+https://github.com/appautomaton/document-SKILLs/tree/master/pdf
+https://github.com/appautomaton/document-SKILLs/tree/master/pptx
+https://github.com/appautomaton/document-SKILLs/tree/master/xlsx
+https://github.com/addyosmani/agent-skills/tree/main/skills/git-workflow-and-versioning
+https://github.com/mattpocock/skills/tree/main/skills/engineering/ask-matt
+https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me
+https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling

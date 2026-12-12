@@ -1,0 +1,68 @@
+{
+  "entries": {
+    "ask-matt": {
+      "branch": "main",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "files": 3,
+      "name": "ask-matt",
+      "path": "skills/engineering/ask-matt",
+      "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/ask-matt"
+    },
+    "docx": {
+      "branch": "master",
+      "commit": "dfb5685ce241dd9e1f6148ceba5977ee43b54d46",
+      "files": 62,
+      "name": "docx",
+      "path": "docx",
+      "source": "https://github.com/appautomaton/document-SKILLs/tree/master/docx"
+    },
+    "git-workflow-and-versioning": {
+      "branch": "main",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "files": 2,
+      "name": "git-workflow-and-versioning",
+      "path": "skills/git-workflow-and-versioning",
+      "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/git-workflow-and-versioning"
+    },
+    "grill-me": {
+      "branch": "main",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "files": 2,
+      "name": "grill-me",
+      "path": "skills/productivity/grill-me",
+      "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me"
+    },
+    "grilling": {
+      "branch": "main",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "files": 2,
+      "name": "grilling",
+      "path": "skills/productivity/grilling",
+      "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling"
+    },
+    "pdf": {
+      "branch": "master",
+      "commit": "dfb5685ce241dd9e1f6148ceba5977ee43b54d46",
+      "files": 14,
+      "name": "pdf",
+      "path": "pdf",
+      "source": "https://github.com/appautomaton/document-SKILLs/tree/master/pdf"
+    },
+    "pptx": {
+      "branch": "master",
+      "commit": "dfb5685ce241dd9e1f6148ceba5977ee43b54d46",
+      "files": 61,
+      "name": "pptx",
+      "path": "pptx",
+      "source": "https://github.com/appautomaton/document-SKILLs/tree/master/pptx"
+    },
+    "xlsx": {
+      "branch": "master",
+      "commit": "dfb5685ce241dd9e1f6148ceba5977ee43b54d46",
+      "files": 3,
+      "name": "xlsx",
+      "path": "xlsx",
+      "source": "https://github.com/appautomaton/document-SKILLs/tree/master/xlsx"
+    }
+  }
+}

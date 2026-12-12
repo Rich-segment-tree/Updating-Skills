@@ -1,0 +1,52 @@
+name: Sync Skills
+
+# 每天北京时间 00:00（UTC 16:00）自动同步 Skill-List.txt 里列出的 skill。
+# 也可以在 Actions 页面手动触发（workflow_dispatch）。
+on:
+  schedule:
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+
+# 同一时间只跑一个同步，避免两个任务同时改 skills/ 造成冲突
+concurrency:
+  group: sync-skills
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync skills
+        env:
+          # 内置 token 即可读取公开仓库；要同步私有仓库需换成有 repo 权限的 secret
+          GITHUB_TOKEN: ${{ secrets.SYNC_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/sync_skills.py
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 只提交同步产物；路径不存在时跳过，避免 git add 报错
+          for p in skills sync-state.json; do
+            [ -e "$p" ] && git add -A -- "$p"
+          done
+          if git diff --cached --quiet; then
+            echo "上游没有变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(skills): sync from Skill-List.txt"
+          git push
