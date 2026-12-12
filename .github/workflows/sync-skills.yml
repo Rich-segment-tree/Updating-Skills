@@ -33,9 +33,6 @@ jobs:
         run: python scripts/selftest.py
 
       - name: Sync skills
-        env:
-          # 内置 token 即可读取公开仓库；要同步私有仓库需换成有 repo 权限的 secret
-          GITHUB_TOKEN: ${{ secrets.SYNC_TOKEN || secrets.GITHUB_TOKEN }}
         run: python scripts/sync_skills.py
 
       - name: Commit and push
