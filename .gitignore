@@ -1,8 +1,7 @@
 # 同步时使用的临时克隆目录
 .sync-tmp/
-# 本地测试用的临时仓库
-.testrepo/
 
-# 同步下来的 skill 由脚本维护，不当作普通源码
+# 本地自检/调试产物
+.testrepo/
 __pycache__/
 *.pyc
