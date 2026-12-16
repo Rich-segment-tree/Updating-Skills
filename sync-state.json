@@ -10,7 +10,7 @@
     },
     "ask-matt": {
       "branch": "main",
-      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "files": 3,
       "name": "ask-matt",
       "path": "skills/engineering/ask-matt",
@@ -34,7 +34,7 @@
     },
     "grilling": {
       "branch": "main",
-      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "files": 2,
       "name": "grilling",
       "path": "skills/productivity/grilling",
