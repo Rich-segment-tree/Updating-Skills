@@ -2,7 +2,7 @@
   "entries": {
     "addyosmani-agent-skills-git-workflow-and-versioning": {
       "branch": "main",
-      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "files": 2,
       "name": "addyosmani-agent-skills-git-workflow-and-versioning",
       "path": "skills/git-workflow-and-versioning",
@@ -10,7 +10,7 @@
     },
     "ask-matt": {
       "branch": "main",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "files": 3,
       "name": "ask-matt",
       "path": "skills/engineering/ask-matt",
@@ -18,7 +18,7 @@
     },
     "code-review-and-quality": {
       "branch": "main",
-      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "files": 4,
       "name": "code-review-and-quality",
       "path": "skills/code-review-and-quality",
@@ -34,7 +34,7 @@
     },
     "grilling": {
       "branch": "main",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "files": 2,
       "name": "grilling",
       "path": "skills/productivity/grilling",
@@ -42,7 +42,7 @@
     },
     "interview-me": {
       "branch": "main",
-      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "files": 1,
       "name": "interview-me",
       "path": "skills/interview-me",
