@@ -66,7 +66,7 @@
     },
     "skill-creator": {
       "branch": "main",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "files": 18,
       "name": "skill-creator",
       "path": "skills/skill-creator",
