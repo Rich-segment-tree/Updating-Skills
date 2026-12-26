@@ -1,21 +1,5 @@
 {
   "entries": {
-    "addyosmani-agent-skills-git-workflow-and-versioning": {
-      "branch": "main",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
-      "files": 2,
-      "name": "addyosmani-agent-skills-git-workflow-and-versioning",
-      "path": "skills/git-workflow-and-versioning",
-      "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/git-workflow-and-versioning"
-    },
-    "ask-matt": {
-      "branch": "main",
-      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
-      "files": 3,
-      "name": "ask-matt",
-      "path": "skills/engineering/ask-matt",
-      "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/ask-matt"
-    },
     "code-review-and-quality": {
       "branch": "main",
       "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
@@ -24,21 +8,13 @@
       "path": "skills/code-review-and-quality",
       "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/code-review-and-quality"
     },
-    "docx": {
-      "branch": "master",
-      "commit": "dfb5685ce241dd9e1f6148ceba5977ee43b54d46",
-      "files": 62,
-      "name": "docx",
-      "path": "docx",
-      "source": "https://github.com/appautomaton/document-SKILLs/tree/master/docx"
-    },
-    "grilling": {
+    "git-workflow-and-versioning": {
       "branch": "main",
-      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "files": 2,
-      "name": "grilling",
-      "path": "skills/productivity/grilling",
-      "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling"
+      "name": "git-workflow-and-versioning",
+      "path": "skills/git-workflow-and-versioning",
+      "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/git-workflow-and-versioning"
     },
     "interview-me": {
       "branch": "main",
@@ -48,22 +24,6 @@
       "path": "skills/interview-me",
       "source": "https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me"
     },
-    "pdf": {
-      "branch": "master",
-      "commit": "dfb5685ce241dd9e1f6148ceba5977ee43b54d46",
-      "files": 14,
-      "name": "pdf",
-      "path": "pdf",
-      "source": "https://github.com/appautomaton/document-SKILLs/tree/master/pdf"
-    },
-    "pptx": {
-      "branch": "master",
-      "commit": "dfb5685ce241dd9e1f6148ceba5977ee43b54d46",
-      "files": 61,
-      "name": "pptx",
-      "path": "pptx",
-      "source": "https://github.com/appautomaton/document-SKILLs/tree/master/pptx"
-    },
     "skill-creator": {
       "branch": "main",
       "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
@@ -71,14 +31,6 @@
       "name": "skill-creator",
       "path": "skills/skill-creator",
       "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
-    },
-    "xlsx": {
-      "branch": "master",
-      "commit": "dfb5685ce241dd9e1f6148ceba5977ee43b54d46",
-      "files": 3,
-      "name": "xlsx",
-      "path": "xlsx",
-      "source": "https://github.com/appautomaton/document-SKILLs/tree/master/xlsx"
     }
   }
 }
