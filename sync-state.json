@@ -2,7 +2,7 @@
   "entries": {
     "code-review-and-quality": {
       "branch": "main",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "commit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
       "files": 4,
       "name": "code-review-and-quality",
       "path": "skills/code-review-and-quality",
@@ -10,7 +10,7 @@
     },
     "git-workflow-and-versioning": {
       "branch": "main",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "commit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
       "files": 2,
       "name": "git-workflow-and-versioning",
       "path": "skills/git-workflow-and-versioning",
@@ -18,7 +18,7 @@
     },
     "interview-me": {
       "branch": "main",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "commit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
       "files": 1,
       "name": "interview-me",
       "path": "skills/interview-me",
